@@ -1,0 +1,13 @@
+# Arquivos de ambiente: segredos nunca vão para o git.
+# Um modelo versionado (ex.: .env.example) entra com uma exceção própria.
+/.env*
+
+# Temporários da raiz, como a mensagem de commit em tmp/commit_msg.txt. Só o
+# conteúdo: um .keep pode voltar com uma exceção (!/tmp/.keep).
+/tmp/*
+
+# Claude Code: arquivos pessoais e gerados nesta máquina.
+# O que é do projeto (CLAUDE.md, settings.json, rules, skills, hooks) é versionado.
+/.claude/settings.local.json
+/.claude/logs/
+/CLAUDE.local.md
