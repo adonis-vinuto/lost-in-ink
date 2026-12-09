@@ -1,3 +1,0 @@
-# Fins de linha LF no repositório e na cópia de trabalho, em qualquer sistema.
-# O git decide o que é texto; um tipo que ele erra entra abaixo (ex.: *.png binary).
-* text=auto eol=lf
